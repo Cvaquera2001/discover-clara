@@ -140,3 +140,6 @@ body{overflow-x:clip}
 .gallery-grid.gallery-three img{width:100%;height:100%;object-fit:cover}
 @media (max-width:760px){.detail-hero-media:has(>video){height:auto!important;min-height:0!important}.detail-hero-media .detail-featured-video{max-height:70svh;aspect-ratio:16/10}.detail-video-hint{font-size:11px!important}.gallery-grid.gallery-three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:530px){.gallery-grid.gallery-three{grid-template-columns:1fr}.detail-hero-media .detail-featured-video{aspect-ratio:4/3;max-height:52svh}}
+
+/* Consistent arrow icons on iOS, Android and desktop: no OS emoji rendering. */
+.icon-arrow{display:inline-block;width:13px;height:13px;min-width:13px;vertical-align:-1px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
